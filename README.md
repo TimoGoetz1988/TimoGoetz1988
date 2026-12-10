@@ -1,20 +1,21 @@
 # Timo Götz — KI-Implementation-Architect & DEKRA-zertifizierter KI-Manager
 
+**Pragmatischer Prozess-Architekt** · Brückenbauer zwischen Handel, Vertrieb und Code.  
 **Komplexität raus. Flow rein.**  
-Ich verbinde operative Praxis in Handel, Vertrieb und Führung mit deterministischer Workflow-Automatisierung, lokalen KI-Architekturen und rechtssicheren Compliance-Lösungen für den Mittelstand (KMU & Handwerk).
+Ich verbinde über 20 Jahre operative Führung im Hochleistungs-Einzelhandel (u. a. ALDI Süd, Nestlé) mit deterministischer Workflow-Automatisierung, lokaler KI und compliance-konformen Lösungen für KMU & Handwerk — ohne Hype, ohne Blackbox.
 
 ---
 
 ## Welches Problem ich löse
 
-Viele Unternehmen scheitern bei KI-Projekten nicht an der Technik, sondern an unstrukturierten Prozessen, DSGVO-Risiken und teuren Cloud-Abos ohne messbaren ROI. Ich baue schlanke, nachvollziehbare Systeme, die Routinearbeit abnehmen – ohne Blackbox und ohne „AI-Slop“.
+Viele Mittelständler scheitern an KI nicht an der Technik, sondern an unstrukturierten Prozessen, DSGVO-Risiken und Cloud-Kosten ohne ROI. Ich baue **retail-hardened** Systeme: jeder Schritt muss sich rechnen, Ausfälle sind inakzeptabel — wie im Filialgeschäft, nur digital.
 
-## Fokus-Bereiche & Referenz-Architekturen
+## Fokus-Bereiche
 
-- **Finanz- & E-Rechnungs-Automatisierung:** ZUGFeRD/XRechnung-Validierung und GoBD-konforme Archivierung.
-- **DSGVO- & Compliance-Gates:** Deterministische PII-Redaction vor KI-Verarbeitung; EU AI Act im Blick.
-- **Workflow-Orchestrierung:** ERP-, Handwerker- und Buchhaltungssysteme via n8n, Python, APIs.
-- **Local-First & Hybrid-KI:** PostgreSQL (`pgvector`), Qdrant, lokale/hybride Modelle für Datensouveränität.
+- **Finanz- & E-Rechnungs-Automatisierung:** ZUGFeRD/XRechnung, GoBD, Human-in-the-Loop.
+- **Compliance-Gates:** PII-Redaction, EU AI Act; DEKRA-Perspektive im Design.
+- **Workflow-Orchestrierung:** n8n, Python, ERP-/Handwerker-Anbindungen.
+- **Local-First & Hybrid-KI:** PostgreSQL (`pgvector`), Qdrant, Datensouveränität.
 
 ## Vorzeige-Repositories
 
@@ -22,20 +23,20 @@ Viele Unternehmen scheitern bei KI-Projekten nicht an der Technik, sondern an un
 |------|--------|
 | [client-project-template](https://github.com/TimoGoetz1988/client-project-template) | Mandanten-Chassis (Docker, n8n, Bruno) |
 | [preflight-guard](https://github.com/TimoGoetz1988/preflight-guard) | HMAC/Sanitizer-Gate vor Automatisierung |
-| [malt-kmu-workflows](https://github.com/TimoGoetz1988/malt-kmu-workflows) | Versionierte E-Rechnungs- & KMU-Workflow-Pakete |
+| [malt-kmu-workflows](https://github.com/TimoGoetz1988/malt-kmu-workflows) | E-Rechnungs- & KMU-Workflow-Pakete |
 | [timogoetz.de](https://github.com/TimoGoetz1988/timogoetz.de) | Portfolio / Web |
 
 ## Technologie-Stack
 
 `Python` · `PostgreSQL / pgvector` · `Qdrant` · `n8n` · `Docker` · `REST APIs` · **Lokale CI (Bruno / pytest / Makefile)** · `Rust` (CLI-Tools)
 
-> Qualitätssicherung auf GitHub bewusst **ohne GitHub Actions** (Free-Tier); Proof lokal auf dem Mac — siehe Showcase-Repos unter `.github/LOCAL_CI.md`.
+> Qualität auf GitHub **ohne GitHub Actions** (Free-Tier); Nachweis lokal — `.github/LOCAL_CI.md` in den Showcase-Repos.
 
-## Qualifikation & Hintergrund
+## Qualifikation
 
 - **DEKRA-zertifizierter KI-Beauftragter / KI-Manager** (EU AI Act, Datenschutz, Risikomanagement)
-- **Prompting Intelligence & KI-Datenmanagement** (WBS Training, Abschlussnote 1,0)
-- **Erfahrung Einzelhandel, Bezirksleitung & B2B-Vertrieb** (u. a. ALDI Süd, Bezirksleitung Außendienst)
+- **WBS Training:** Prompting Intelligence & KI-Datenmanagement (Abschlussnote 1,0; Python & KI-Datenmanagement 100%)
+- **Hintergrund:** Filial- & Bezirksführung, B2B-Vertrieb — Disziplin, Durchsatz, Teamführung unter Druck
 
 ## Kontakt
 
